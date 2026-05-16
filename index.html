@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Shivam Jha — Gaming Portfolio</title>
+  <meta name="description" content="Interactive gaming-style portfolio for Shivam Jha. AI/ML, Full Stack, and scalable software engineering." />
+  <link rel="stylesheet" href="styles.css" />
+  <meta name="theme-color" content="#070A12" />
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="hud" aria-label="Top HUD">
+    <div class="hud__left">
+      <div class="brand">
+        <span class="brand__logo" aria-hidden="true">⛏️</span>
+        <div>
+          <div class="brand__name">Shivam Jha</div>
+          <div class="brand__tag">AI • Full Stack • Scalable Engineering</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hud__center" aria-hidden="true">
+      <div class="bar">
+        <div class="bar__label">XP</div>
+        <div class="bar__track">
+          <div id="xpFill" class="bar__fill" style="width: 12%"></div>
+        </div>
+        <div class="bar__value"><span id="xpValue">120</span>/1000</div>
+      </div>
+    </div>
+
+    <div class="hud__right">
+      <div class="chip" title="Phone">📱 <a href="tel:7973010037">7973010037</a></div>
+      <div class="chip" title="GitHub">🐙 <a href="https://github.com/shiven123-sys" target="_blank" rel="noreferrer">shiven123-sys</a></div>
+      <div class="chip" title="LinkedIn">💼 <a href="https://www.linkedin.com/in/shivam-kumar-jha-49b926300/" target="_blank" rel="noreferrer">shivam-kumar-jha</a></div>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <section class="scene" aria-label="Gaming portfolio scene">
+      <div class="scene__bg" aria-hidden="true">
+        <div class="stars" data-speed="1"></div>
+        <div class="stars" data-speed="2"></div>
+        <div class="stars" data-speed="3"></div>
+        <div class="grid"></div>
+      </div>
+
+      <div class="arena">
+        <aside class="panel" aria-label="Character panel">
+          <h1 class="panel__title">Quest Log</h1>
+          <p class="panel__subtitle">Move through sections. Collect skills. Claim the bio.</p>
+
+          <div class="tabs" role="tablist" aria-label="Portfolio tabs">
+            <button class="tab tab--active" role="tab" aria-selected="true" aria-controls="tab-about" data-tab="about">About</button>
+            <button class="tab" role="tab" aria-selected="false" aria-controls="tab-skills" data-tab="skills">Skills</button>
+            <button class="tab" role="tab" aria-selected="false" aria-controls="tab-projects" data-tab="projects">Projects</button>
+            <button class="tab" role="tab" aria-selected="false" aria-controls="tab-experience" data-tab="experience">Experience</button>
+            <button class="tab" role="tab" aria-selected="false" aria-controls="tab-achievements" data-tab="achievements">Certifications</button>
+          </div>
+
+          <div class="tab-panels">
+            <div id="tab-about" class="tab-panel tab-panel--active" role="tabpanel">
+              <div class="card">
+                <h2>Profile</h2>
+                <ul class="list">
+                  <li>Passionate about innovation driven <strong>Artificial Intelligence</strong> based technologies.</li>
+                  <li>Expertise in <strong>AI</strong>, <strong>Full Stack Development</strong>, and scalable software engineering.</li>
+                  <li>Experienced in intelligent systems: recommendation engines, AI powered assistants, modern web apps.</li>
+                </ul>
+                <div class="actions">
+                  <button id="btnStart" class="btn btn--primary">🎮 Start Quest</button>
+                  <button id="btnCollect" class="btn">✨ Collect XP</button>
+                </div>
+              </div>
+              <div class="card card--glow">
+                <h2>Education</h2>
+                <p>College: <strong>Panjab (Punjab)</strong> • Specialized in <strong>AI & Data Science</strong> • B.Tech background.</p>
+              </div>
+            </div>
+
+            <div id="tab-skills" class="tab-panel" role="tabpanel">
+              <div class="card">
+                <h2>Skill Matrix</h2>
+                <div class="skills" id="skillsGrid" aria-label="Skills grid"></div>
+              </div>
+            </div>
+
+            <div id="tab-projects" class="tab-panel" role="tabpanel">
+              <div class="card">
+                <h2>Projects</h2>
+                <div class="timeline" id="projectsTimeline"></div>
+              </div>
+            </div>
+
+            <div id="tab-experience" class="tab-panel" role="tabpanel">
+              <div class="card">
+                <h2>Experience</h2>
+                <div class="timeline" id="experienceTimeline"></div>
+              </div>
+            </div>
+
+            <div id="tab-achievements" class="tab-panel" role="tabpanel">
+              <div class="card">
+                <h2>Achievements & Certifications</h2>
+                <ul class="list">
+                  <li><strong>AWS Certified</strong> Machine Learning — Specialty.</li>
+                  <li>Certified by <strong>Savient</strong> (Cyber Security).</li>
+                  <li>IBM Applied AI Capstone Project Certification.</li>
+                  <li><strong>Top 10 Finalist</strong> of <strong>CT Hackathon</strong>.</li>
+                  <li>Built Smart AI Resume Scanner in <strong>Chandigarh University</strong> Hackathon.</li>
+                </ul>
+              </div>
+              <div class="card card--glow">
+                <h2>Hackathon Highlights</h2>
+                <p>Smart resume scanning, AI/NLP chat systems, and practical problem-solving under real constraints.</p>
+              </div>
+            </div>
+          </div>
+        </aside>
+
+        <section class="player" aria-label="Player section">
+          <div class="player__top">
+            <div class="avatar" aria-hidden="true">
+              <div id="avatarGlow" class="avatar__glow"></div>
+              <div class="avatar__core">🧠</div>
+              <div class="avatar__ring"></div>
+            </div>
+            <div>
+              <div class="player__name">AI Specialist</div>
+              <div class="player__meta">TensorFlow • React • Python • Cloud</div>
+            </div>
+          </div>
+
+          <div class="console" aria-label="In-game console">
+            <div class="console__title">Console</div>
+            <div class="console__body" id="consoleBody"></div>
+            <div class="console__hint">Tip: Click <strong>Start Quest</strong>, then <strong>Collect XP</strong> and switch tabs.</div>
+          </div>
+
+          <div class="map" aria-label="Skill map">
+            <div class="map__title">Clickable Map</div>
+            <div class="map__grid" id="mapGrid">
+              <button class="node" data-quest="AI & NLP">AI & NLP</button>
+              <button class="node" data-quest="Full Stack">Full Stack</button>
+              <button class="node" data-quest="Cloud">Cloud</button>
+              <button class="node" data-quest="DSA & DBMS">DSA & DBMS</button>
+              <button class="node" data-quest="React">React</button>
+              <button class="node" data-quest="Python">Python</button>
+            </div>
+          </div>
+
+          <footer class="footer">
+            <div>Built as an interactive gaming portfolio experience.</div>
+            <div class="kbd">Keyboard: <span>1-5</span> Tabs • <span>Q</span> Start • <span>X</span> Collect</div>
+          </footer>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
+
