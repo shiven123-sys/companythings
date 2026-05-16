@@ -1,0 +1,2 @@
+# companythings
+for internship requirement 
